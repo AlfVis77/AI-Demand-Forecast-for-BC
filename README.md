@@ -163,5 +163,4 @@ are suggestions; review them before making business decisions.
 
 ## License
 
-MIT. See [LICENSE](./LICENSE). Microsoft copyright notices are retained in the
-capability-registration source files that contain them.
+MIT. See [LICENSE](./LICENSE).
