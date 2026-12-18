@@ -1,0 +1,6 @@
+.alpackages/
+.vscode/.alcache/
+.vscode/launch.json
+.vscode/rad.json
+*.app
+/test/*.png
