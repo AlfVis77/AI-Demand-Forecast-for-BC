@@ -16,6 +16,8 @@ permissionset 50100 "AI Demand Forecast"
         page "AI Demand Forecast Details" = X,
         page "AI Demand Forecast Preview" = X,
         page "AI Demand Forecast Summary" = X,
+        tabledata "AI Demand Forecast Buffer" = RIMD,
+        tabledata "AI Demand Forecast History" = RIMD,
         tabledata "AI Demand Forecast Location" = R,
         tabledata "AI Demand Forecast Summary" = RIM,
         tabledata "AI Demand Forecast Setup" = R,
